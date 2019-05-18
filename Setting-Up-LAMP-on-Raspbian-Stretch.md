@@ -40,3 +40,7 @@ To allow passwordless access, uncomment the lines in /etc/phpmyadmin/config.inc.
 `sudo service apache2 restart`<br>
 
 Pointing your browser at http://127.0.0.1/phpmyadmin should then give access to the phpmyadmin tool
+
+## Public Webpage
+Place index.php and website files in:<br>
+`/var/www/html`
